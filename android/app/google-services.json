@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612617373870",
+    "project_id": "registration-data-db2c9",
+    "storage_bucket": "registration-data-db2c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612617373870:android:358010d184368f71c9853f",
+        "android_client_info": {
+          "package_name": "com.example.loginpage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL_q4Ox3r671DYdK8-XGMQ8EVnXyxOA20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
